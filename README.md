@@ -1,2 +1,10 @@
-# FullStack-3D-Responsive-Website
-Full-stack responsive website fully developed with prompt engineering and AI-assisted workflows. Built using React, Next.js, Adobe Creative Suite, Substance, and Cinema 4D. Features interactive 3D, cross-browser animations with Lottie/WebM, and AI-generated music and assets.
+# FullStack 3D Responsive Website  
+
+Website App Style, developed entirely through prompt engineering and AI-assisted workflows.  
+Built with React, Next.js, VS Code, Adobe Creative Suite, Substance, and Cinema 4D.  
+All music and visual assets were generated with AI-driven prompt engineering.  
+
+The site includes interactive 3D elements, responsive design, and cross-browser compatibility with Lottie + WebM animations.  
+Deployed as a seamless, dynamic, and immersive web experience.  
+
+🔗 **Live Demo:** [Visit the site on Netlify](https://studio-kovic.netlify.app/)
